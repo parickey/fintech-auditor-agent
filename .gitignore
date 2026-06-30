@@ -6,11 +6,6 @@ __pycache__/
 venv/
 .env
 
-# Build and reports
-outputs/
-logs/
-*.log
-
 # Jupyter
 .ipynb_checkpoints/
 

@@ -1,0 +1,535 @@
+2026-06-29 20:01:12,578 | WARNING | fintech_auditor_agent | Missing LangSmith environment variables: LANGCHAIN_TRACING_V2, LANGCHAIN_ENDPOINT, LANGCHAIN_API_KEY, LANGCHAIN_PROJECT
+2026-06-29 20:10:09,935 | WARNING | fintech_auditor_agent | Missing LangSmith environment variables: LANGCHAIN_TRACING_V2, LANGCHAIN_ENDPOINT, LANGCHAIN_API_KEY, LANGCHAIN_PROJECT
+2026-06-29 20:21:18,005 | INFO | fintech_auditor_agent | Processing dossier: dossier_001
+2026-06-29 20:21:18,007 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_001/bureau_report.pdf
+2026-06-29 20:21:18,007 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_001/profile.json
+2026-06-29 20:21:18,008 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_001/transactions.csv
+2026-06-29 20:56:02,846 | INFO | fintech_auditor_agent | Processing dossier: dossier_001
+2026-06-29 20:56:02,848 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_001/bureau_report.pdf
+2026-06-29 20:56:02,848 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_001/profile.json
+2026-06-29 20:56:02,849 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_001/transactions.csv
+2026-06-29 20:56:06,263 | INFO | fintech_auditor_agent | Dossier dossier_001 completed with status=Non-Compliant findings=1
+2026-06-29 20:56:06,263 | INFO | fintech_auditor_agent | Processing dossier: dossier_002
+2026-06-29 20:56:06,265 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_002/bureau_report.pdf
+2026-06-29 20:56:06,266 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_002/profile.json
+2026-06-29 20:56:06,268 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_002/transactions.csv
+2026-06-29 20:56:07,628 | INFO | fintech_auditor_agent | Dossier dossier_002 completed with status=Non-Compliant findings=1
+2026-06-29 20:56:07,629 | INFO | fintech_auditor_agent | Processing dossier: dossier_003
+2026-06-29 20:56:07,630 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_003/bureau_report.pdf
+2026-06-29 20:56:07,631 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_003/profile.json
+2026-06-29 20:56:07,632 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_003/transactions.csv
+2026-06-29 20:56:09,469 | INFO | fintech_auditor_agent | Dossier dossier_003 completed with status=Non-Compliant findings=1
+2026-06-29 20:56:09,469 | INFO | fintech_auditor_agent | Processing dossier: dossier_004
+2026-06-29 20:56:09,471 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_004/bureau_report.pdf
+2026-06-29 20:56:09,472 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_004/profile.json
+2026-06-29 20:56:09,474 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_004/transactions.csv
+2026-06-29 20:56:10,958 | INFO | fintech_auditor_agent | Dossier dossier_004 completed with status=Non-Compliant findings=1
+2026-06-29 20:56:10,958 | INFO | fintech_auditor_agent | Processing dossier: dossier_005
+2026-06-29 20:56:10,960 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_005/bureau_report.pdf
+2026-06-29 20:56:10,961 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_005/profile.json
+2026-06-29 20:56:10,963 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_005/transactions.csv
+2026-06-29 20:56:12,929 | INFO | fintech_auditor_agent | Dossier dossier_005 completed with status=Non-Compliant findings=1
+2026-06-29 20:56:12,934 | INFO | fintech_auditor_agent | Structured report JSON written to outputs/structured_financial_audit_report.json
+2026-06-29 20:56:12,935 | INFO | fintech_auditor_agent | Structured report CSV written to outputs/structured_financial_audit_report.csv
+2026-06-29 21:54:02,723 | INFO | fintech_auditor_agent | Processing dossier: dossier_001
+2026-06-29 21:54:02,724 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_001/bureau_report.pdf
+2026-06-29 21:54:02,724 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_001/profile.json
+2026-06-29 21:54:02,725 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_001/transactions.csv
+2026-06-29 21:54:06,134 | INFO | fintech_auditor_agent | Dossier dossier_001 completed with status=Non-Compliant findings=1
+2026-06-29 21:54:06,134 | INFO | fintech_auditor_agent | Processing dossier: dossier_002
+2026-06-29 21:54:06,135 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_002/bureau_report.pdf
+2026-06-29 21:54:06,135 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_002/profile.json
+2026-06-29 21:54:06,137 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_002/transactions.csv
+2026-06-29 21:54:07,755 | INFO | fintech_auditor_agent | Dossier dossier_002 completed with status=Non-Compliant findings=1
+2026-06-29 21:54:07,755 | INFO | fintech_auditor_agent | Processing dossier: dossier_003
+2026-06-29 21:54:07,757 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_003/bureau_report.pdf
+2026-06-29 21:54:07,757 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_003/profile.json
+2026-06-29 21:54:07,759 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_003/transactions.csv
+2026-06-29 21:54:09,180 | INFO | fintech_auditor_agent | Dossier dossier_003 completed with status=Non-Compliant findings=1
+2026-06-29 21:54:09,181 | INFO | fintech_auditor_agent | Processing dossier: dossier_004
+2026-06-29 21:54:09,182 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_004/bureau_report.pdf
+2026-06-29 21:54:09,183 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_004/profile.json
+2026-06-29 21:54:09,184 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_004/transactions.csv
+2026-06-29 21:54:10,955 | INFO | fintech_auditor_agent | Dossier dossier_004 completed with status=Non-Compliant findings=1
+2026-06-29 21:54:10,955 | INFO | fintech_auditor_agent | Processing dossier: dossier_005
+2026-06-29 21:54:10,957 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_005/bureau_report.pdf
+2026-06-29 21:54:10,957 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_005/profile.json
+2026-06-29 21:54:10,959 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_005/transactions.csv
+2026-06-29 21:54:12,340 | INFO | fintech_auditor_agent | Dossier dossier_005 completed with status=Non-Compliant findings=1
+2026-06-29 21:54:12,340 | INFO | fintech_auditor_agent | Processing dossier: dossier_006
+2026-06-29 21:54:12,341 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_006/bureau_report.pdf
+2026-06-29 21:54:12,342 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_006/profile.json
+2026-06-29 21:54:12,343 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_006/transactions.csv
+2026-06-29 21:54:13,639 | INFO | fintech_auditor_agent | Dossier dossier_006 completed with status=Non-Compliant findings=1
+2026-06-29 21:54:13,639 | INFO | fintech_auditor_agent | Processing dossier: dossier_007
+2026-06-29 21:54:13,641 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_007/bureau_report.pdf
+2026-06-29 21:54:13,642 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_007/profile.json
+2026-06-29 21:54:13,644 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_007/transactions.csv
+2026-06-29 21:54:15,034 | INFO | fintech_auditor_agent | Dossier dossier_007 completed with status=Non-Compliant findings=1
+2026-06-29 21:54:15,034 | INFO | fintech_auditor_agent | Processing dossier: dossier_008
+2026-06-29 21:54:15,036 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_008/bureau_report.pdf
+2026-06-29 21:54:15,036 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_008/profile.json
+2026-06-29 21:54:15,038 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_008/transactions.csv
+2026-06-29 21:54:17,378 | INFO | fintech_auditor_agent | Dossier dossier_008 completed with status=Non-Compliant findings=1
+2026-06-29 21:54:17,379 | INFO | fintech_auditor_agent | Processing dossier: dossier_009
+2026-06-29 21:54:17,380 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_009/bureau_report.pdf
+2026-06-29 21:54:17,380 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_009/profile.json
+2026-06-29 21:54:17,381 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_009/transactions.csv
+2026-06-29 21:54:19,183 | INFO | fintech_auditor_agent | Dossier dossier_009 completed with status=Non-Compliant findings=1
+2026-06-29 21:54:19,183 | INFO | fintech_auditor_agent | Processing dossier: dossier_010
+2026-06-29 21:54:19,185 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_010/bureau_report.pdf
+2026-06-29 21:54:19,186 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_010/profile.json
+2026-06-29 21:54:19,187 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_010/transactions.csv
+2026-06-29 21:54:20,662 | INFO | fintech_auditor_agent | Dossier dossier_010 completed with status=Non-Compliant findings=1
+2026-06-29 21:54:20,663 | INFO | fintech_auditor_agent | Processing dossier: dossier_011
+2026-06-29 21:54:20,664 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_011/bureau_report.pdf
+2026-06-29 21:54:20,664 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_011/profile.json
+2026-06-29 21:54:20,666 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_011/transactions.csv
+2026-06-29 21:54:22,111 | INFO | fintech_auditor_agent | Dossier dossier_011 completed with status=Non-Compliant findings=1
+2026-06-29 21:54:22,111 | INFO | fintech_auditor_agent | Processing dossier: dossier_012
+2026-06-29 21:54:22,112 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_012/bureau_report.pdf
+2026-06-29 21:54:22,113 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_012/profile.json
+2026-06-29 21:54:22,114 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_012/transactions.csv
+2026-06-29 21:54:23,661 | INFO | fintech_auditor_agent | Dossier dossier_012 completed with status=Non-Compliant findings=1
+2026-06-29 21:54:23,661 | INFO | fintech_auditor_agent | Processing dossier: dossier_013
+2026-06-29 21:54:23,662 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_013/bureau_report.pdf
+2026-06-29 21:54:23,663 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_013/profile.json
+2026-06-29 21:54:23,664 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_013/transactions.csv
+2026-06-29 21:54:24,946 | INFO | fintech_auditor_agent | Dossier dossier_013 completed with status=Non-Compliant findings=1
+2026-06-29 21:54:24,946 | INFO | fintech_auditor_agent | Processing dossier: dossier_014
+2026-06-29 21:54:24,948 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_014/bureau_report.pdf
+2026-06-29 21:54:24,948 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_014/profile.json
+2026-06-29 21:54:24,950 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_014/transactions.csv
+2026-06-29 21:54:26,422 | INFO | fintech_auditor_agent | Dossier dossier_014 completed with status=Non-Compliant findings=1
+2026-06-29 21:54:26,423 | INFO | fintech_auditor_agent | Processing dossier: dossier_015
+2026-06-29 21:54:26,425 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_015/bureau_report.pdf
+2026-06-29 21:54:26,425 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_015/profile.json
+2026-06-29 21:54:26,427 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_015/transactions.csv
+2026-06-29 21:54:27,772 | INFO | fintech_auditor_agent | Dossier dossier_015 completed with status=Non-Compliant findings=1
+2026-06-29 21:54:27,773 | INFO | fintech_auditor_agent | Processing dossier: dossier_016
+2026-06-29 21:54:27,774 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_016/bureau_report.pdf
+2026-06-29 21:54:27,774 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_016/profile.json
+2026-06-29 21:54:27,775 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_016/transactions.csv
+2026-06-29 21:54:30,237 | INFO | fintech_auditor_agent | Dossier dossier_016 completed with status=Non-Compliant findings=1
+2026-06-29 21:54:30,237 | INFO | fintech_auditor_agent | Processing dossier: dossier_017
+2026-06-29 21:54:30,239 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_017/bureau_report.pdf
+2026-06-29 21:54:30,240 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_017/profile.json
+2026-06-29 21:54:30,241 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_017/transactions.csv
+2026-06-29 21:54:31,632 | INFO | fintech_auditor_agent | Dossier dossier_017 completed with status=Non-Compliant findings=1
+2026-06-29 21:54:31,632 | INFO | fintech_auditor_agent | Processing dossier: dossier_018
+2026-06-29 21:54:31,633 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_018/bureau_report.pdf
+2026-06-29 21:54:31,634 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_018/profile.json
+2026-06-29 21:54:31,635 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_018/transactions.csv
+2026-06-29 21:54:33,408 | INFO | fintech_auditor_agent | Dossier dossier_018 completed with status=Non-Compliant findings=1
+2026-06-29 21:54:33,408 | INFO | fintech_auditor_agent | Processing dossier: dossier_019
+2026-06-29 21:54:33,410 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_019/bureau_report.pdf
+2026-06-29 21:54:33,410 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_019/profile.json
+2026-06-29 21:54:33,412 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_019/transactions.csv
+2026-06-29 21:54:34,829 | INFO | fintech_auditor_agent | Dossier dossier_019 completed with status=Non-Compliant findings=1
+2026-06-29 21:54:34,829 | INFO | fintech_auditor_agent | Processing dossier: dossier_020
+2026-06-29 21:54:34,830 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_020/bureau_report.pdf
+2026-06-29 21:54:34,831 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_020/profile.json
+2026-06-29 21:54:34,832 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_020/transactions.csv
+2026-06-29 21:54:37,076 | INFO | fintech_auditor_agent | Dossier dossier_020 completed with status=Non-Compliant findings=1
+2026-06-29 21:54:37,077 | INFO | fintech_auditor_agent | Processing dossier: dossier_021
+2026-06-29 21:54:37,078 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_021/bureau_report.pdf
+2026-06-29 21:54:37,079 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_021/profile.json
+2026-06-29 21:54:37,080 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_021/transactions.csv
+2026-06-29 21:54:39,433 | INFO | fintech_auditor_agent | Dossier dossier_021 completed with status=Non-Compliant findings=1
+2026-06-29 21:54:39,433 | INFO | fintech_auditor_agent | Processing dossier: dossier_022
+2026-06-29 21:54:39,434 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_022/bureau_report.pdf
+2026-06-29 21:54:39,436 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_022/profile.json
+2026-06-29 21:54:39,437 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_022/transactions.csv
+2026-06-29 21:54:40,802 | INFO | fintech_auditor_agent | Dossier dossier_022 completed with status=Non-Compliant findings=1
+2026-06-29 21:54:40,802 | INFO | fintech_auditor_agent | Processing dossier: dossier_023
+2026-06-29 21:54:40,804 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_023/bureau_report.pdf
+2026-06-29 21:54:40,806 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_023/profile.json
+2026-06-29 21:54:40,807 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_023/transactions.csv
+2026-06-29 21:54:42,159 | INFO | fintech_auditor_agent | Dossier dossier_023 completed with status=Non-Compliant findings=1
+2026-06-29 21:54:42,159 | INFO | fintech_auditor_agent | Processing dossier: dossier_024
+2026-06-29 21:54:42,161 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_024/bureau_report.pdf
+2026-06-29 21:54:42,162 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_024/profile.json
+2026-06-29 21:54:42,163 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_024/transactions.csv
+2026-06-29 21:54:43,494 | INFO | fintech_auditor_agent | Dossier dossier_024 completed with status=Non-Compliant findings=1
+2026-06-29 21:54:43,495 | INFO | fintech_auditor_agent | Processing dossier: dossier_025
+2026-06-29 21:54:43,496 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_025/bureau_report.pdf
+2026-06-29 21:54:43,498 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_025/profile.json
+2026-06-29 21:54:43,499 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_025/transactions.csv
+2026-06-29 21:54:45,524 | INFO | fintech_auditor_agent | Dossier dossier_025 completed with status=Non-Compliant findings=1
+2026-06-29 21:54:45,524 | INFO | fintech_auditor_agent | Processing dossier: dossier_026
+2026-06-29 21:54:45,526 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_026/bureau_report.pdf
+2026-06-29 21:54:45,527 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_026/profile.json
+2026-06-29 21:54:45,529 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_026/transactions.csv
+2026-06-29 21:54:46,825 | INFO | fintech_auditor_agent | Dossier dossier_026 completed with status=Non-Compliant findings=1
+2026-06-29 21:54:46,826 | INFO | fintech_auditor_agent | Processing dossier: dossier_027
+2026-06-29 21:54:46,827 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_027/bureau_report.pdf
+2026-06-29 21:54:46,829 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_027/profile.json
+2026-06-29 21:54:46,830 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_027/transactions.csv
+2026-06-29 21:54:48,288 | INFO | fintech_auditor_agent | Dossier dossier_027 completed with status=Non-Compliant findings=1
+2026-06-29 21:54:48,289 | INFO | fintech_auditor_agent | Processing dossier: dossier_028
+2026-06-29 21:54:48,291 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_028/bureau_report.pdf
+2026-06-29 21:54:48,292 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_028/profile.json
+2026-06-29 21:54:48,294 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_028/transactions.csv
+2026-06-29 21:54:49,802 | INFO | fintech_auditor_agent | Dossier dossier_028 completed with status=Non-Compliant findings=1
+2026-06-29 21:54:49,802 | INFO | fintech_auditor_agent | Processing dossier: dossier_029
+2026-06-29 21:54:49,803 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_029/bureau_report.pdf
+2026-06-29 21:54:49,804 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_029/profile.json
+2026-06-29 21:54:49,805 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_029/transactions.csv
+2026-06-29 21:54:51,433 | INFO | fintech_auditor_agent | Dossier dossier_029 completed with status=Non-Compliant findings=1
+2026-06-29 21:54:51,433 | INFO | fintech_auditor_agent | Processing dossier: dossier_030
+2026-06-29 21:54:51,434 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_030/bureau_report.pdf
+2026-06-29 21:54:51,435 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_030/profile.json
+2026-06-29 21:54:51,436 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_030/transactions.csv
+2026-06-29 21:54:53,500 | INFO | fintech_auditor_agent | Dossier dossier_030 completed with status=Non-Compliant findings=1
+2026-06-29 21:54:53,500 | INFO | fintech_auditor_agent | Processing dossier: dossier_031
+2026-06-29 21:54:53,501 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_031/bureau_report.pdf
+2026-06-29 21:54:53,502 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_031/profile.json
+2026-06-29 21:54:53,503 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_031/transactions.csv
+2026-06-29 21:54:55,473 | INFO | fintech_auditor_agent | Dossier dossier_031 completed with status=Non-Compliant findings=1
+2026-06-29 21:54:55,474 | INFO | fintech_auditor_agent | Processing dossier: dossier_032
+2026-06-29 21:54:55,476 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_032/bureau_report.pdf
+2026-06-29 21:54:55,478 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_032/profile.json
+2026-06-29 21:54:55,479 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_032/transactions.csv
+2026-06-29 21:54:56,790 | INFO | fintech_auditor_agent | Dossier dossier_032 completed with status=Non-Compliant findings=1
+2026-06-29 21:54:56,791 | INFO | fintech_auditor_agent | Processing dossier: dossier_033
+2026-06-29 21:54:56,793 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_033/bureau_report.pdf
+2026-06-29 21:54:56,794 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_033/profile.json
+2026-06-29 21:54:56,796 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_033/transactions.csv
+2026-06-29 21:54:58,922 | INFO | fintech_auditor_agent | Dossier dossier_033 completed with status=Non-Compliant findings=1
+2026-06-29 21:54:58,922 | INFO | fintech_auditor_agent | Processing dossier: dossier_034
+2026-06-29 21:54:58,923 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_034/bureau_report.pdf
+2026-06-29 21:54:58,925 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_034/profile.json
+2026-06-29 21:54:58,927 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_034/transactions.csv
+2026-06-29 21:55:00,657 | INFO | fintech_auditor_agent | Dossier dossier_034 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:00,657 | INFO | fintech_auditor_agent | Processing dossier: dossier_035
+2026-06-29 21:55:00,659 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_035/bureau_report.pdf
+2026-06-29 21:55:00,660 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_035/profile.json
+2026-06-29 21:55:00,662 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_035/transactions.csv
+2026-06-29 21:55:02,310 | INFO | fintech_auditor_agent | Dossier dossier_035 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:02,310 | INFO | fintech_auditor_agent | Processing dossier: dossier_036
+2026-06-29 21:55:02,312 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_036/bureau_report.pdf
+2026-06-29 21:55:02,313 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_036/profile.json
+2026-06-29 21:55:02,315 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_036/transactions.csv
+2026-06-29 21:55:03,672 | INFO | fintech_auditor_agent | Dossier dossier_036 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:03,672 | INFO | fintech_auditor_agent | Processing dossier: dossier_037
+2026-06-29 21:55:03,674 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_037/bureau_report.pdf
+2026-06-29 21:55:03,674 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_037/profile.json
+2026-06-29 21:55:03,676 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_037/transactions.csv
+2026-06-29 21:55:04,959 | INFO | fintech_auditor_agent | Dossier dossier_037 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:04,959 | INFO | fintech_auditor_agent | Processing dossier: dossier_038
+2026-06-29 21:55:04,961 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_038/bureau_report.pdf
+2026-06-29 21:55:04,961 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_038/profile.json
+2026-06-29 21:55:04,963 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_038/transactions.csv
+2026-06-29 21:55:06,211 | INFO | fintech_auditor_agent | Dossier dossier_038 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:06,212 | INFO | fintech_auditor_agent | Processing dossier: dossier_039
+2026-06-29 21:55:06,213 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_039/bureau_report.pdf
+2026-06-29 21:55:06,214 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_039/profile.json
+2026-06-29 21:55:06,215 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_039/transactions.csv
+2026-06-29 21:55:09,568 | INFO | fintech_auditor_agent | Dossier dossier_039 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:09,569 | INFO | fintech_auditor_agent | Processing dossier: dossier_040
+2026-06-29 21:55:09,570 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_040/bureau_report.pdf
+2026-06-29 21:55:09,572 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_040/profile.json
+2026-06-29 21:55:09,573 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_040/transactions.csv
+2026-06-29 21:55:10,774 | INFO | fintech_auditor_agent | Dossier dossier_040 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:10,774 | INFO | fintech_auditor_agent | Processing dossier: dossier_041
+2026-06-29 21:55:10,775 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_041/bureau_report.pdf
+2026-06-29 21:55:10,777 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_041/profile.json
+2026-06-29 21:55:10,778 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_041/transactions.csv
+2026-06-29 21:55:11,981 | INFO | fintech_auditor_agent | Dossier dossier_041 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:11,982 | INFO | fintech_auditor_agent | Processing dossier: dossier_042
+2026-06-29 21:55:11,984 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_042/bureau_report.pdf
+2026-06-29 21:55:11,985 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_042/profile.json
+2026-06-29 21:55:11,987 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_042/transactions.csv
+2026-06-29 21:55:13,190 | INFO | fintech_auditor_agent | Dossier dossier_042 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:13,190 | INFO | fintech_auditor_agent | Processing dossier: dossier_043
+2026-06-29 21:55:13,192 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_043/bureau_report.pdf
+2026-06-29 21:55:13,194 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_043/profile.json
+2026-06-29 21:55:13,196 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_043/transactions.csv
+2026-06-29 21:55:14,558 | INFO | fintech_auditor_agent | Dossier dossier_043 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:14,558 | INFO | fintech_auditor_agent | Processing dossier: dossier_044
+2026-06-29 21:55:14,560 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_044/bureau_report.pdf
+2026-06-29 21:55:14,561 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_044/profile.json
+2026-06-29 21:55:14,562 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_044/transactions.csv
+2026-06-29 21:55:15,989 | INFO | fintech_auditor_agent | Dossier dossier_044 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:15,989 | INFO | fintech_auditor_agent | Processing dossier: dossier_045
+2026-06-29 21:55:15,991 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_045/bureau_report.pdf
+2026-06-29 21:55:15,992 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_045/profile.json
+2026-06-29 21:55:15,995 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_045/transactions.csv
+2026-06-29 21:55:17,237 | INFO | fintech_auditor_agent | Dossier dossier_045 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:17,237 | INFO | fintech_auditor_agent | Processing dossier: dossier_046
+2026-06-29 21:55:17,239 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_046/bureau_report.pdf
+2026-06-29 21:55:17,240 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_046/profile.json
+2026-06-29 21:55:17,241 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_046/transactions.csv
+2026-06-29 21:55:18,747 | INFO | fintech_auditor_agent | Dossier dossier_046 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:18,747 | INFO | fintech_auditor_agent | Processing dossier: dossier_047
+2026-06-29 21:55:18,748 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_047/bureau_report.pdf
+2026-06-29 21:55:18,749 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_047/profile.json
+2026-06-29 21:55:18,750 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_047/transactions.csv
+2026-06-29 21:55:20,694 | INFO | fintech_auditor_agent | Dossier dossier_047 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:20,694 | INFO | fintech_auditor_agent | Processing dossier: dossier_048
+2026-06-29 21:55:20,696 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_048/bureau_report.pdf
+2026-06-29 21:55:20,698 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_048/profile.json
+2026-06-29 21:55:20,699 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_048/transactions.csv
+2026-06-29 21:55:21,953 | INFO | fintech_auditor_agent | Dossier dossier_048 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:21,954 | INFO | fintech_auditor_agent | Processing dossier: dossier_049
+2026-06-29 21:55:21,955 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_049/bureau_report.pdf
+2026-06-29 21:55:21,956 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_049/profile.json
+2026-06-29 21:55:21,957 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_049/transactions.csv
+2026-06-29 21:55:23,172 | INFO | fintech_auditor_agent | Dossier dossier_049 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:23,172 | INFO | fintech_auditor_agent | Processing dossier: dossier_050
+2026-06-29 21:55:23,174 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_050/bureau_report.pdf
+2026-06-29 21:55:23,175 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_050/profile.json
+2026-06-29 21:55:23,177 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_050/transactions.csv
+2026-06-29 21:55:24,722 | INFO | fintech_auditor_agent | Dossier dossier_050 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:24,723 | INFO | fintech_auditor_agent | Processing dossier: dossier_051
+2026-06-29 21:55:24,725 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_051/bureau_report.pdf
+2026-06-29 21:55:24,727 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_051/profile.json
+2026-06-29 21:55:24,729 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_051/transactions.csv
+2026-06-29 21:55:26,173 | INFO | fintech_auditor_agent | Dossier dossier_051 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:26,174 | INFO | fintech_auditor_agent | Processing dossier: dossier_052
+2026-06-29 21:55:26,176 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_052/bureau_report.pdf
+2026-06-29 21:55:26,178 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_052/profile.json
+2026-06-29 21:55:26,179 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_052/transactions.csv
+2026-06-29 21:55:27,497 | INFO | fintech_auditor_agent | Dossier dossier_052 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:27,498 | INFO | fintech_auditor_agent | Processing dossier: dossier_053
+2026-06-29 21:55:27,498 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_053/bureau_report.pdf
+2026-06-29 21:55:27,499 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_053/profile.json
+2026-06-29 21:55:27,500 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_053/transactions.csv
+2026-06-29 21:55:28,783 | INFO | fintech_auditor_agent | Dossier dossier_053 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:28,783 | INFO | fintech_auditor_agent | Processing dossier: dossier_054
+2026-06-29 21:55:28,785 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_054/bureau_report.pdf
+2026-06-29 21:55:28,786 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_054/profile.json
+2026-06-29 21:55:28,787 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_054/transactions.csv
+2026-06-29 21:55:29,924 | INFO | fintech_auditor_agent | Dossier dossier_054 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:29,924 | INFO | fintech_auditor_agent | Processing dossier: dossier_055
+2026-06-29 21:55:29,926 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_055/bureau_report.pdf
+2026-06-29 21:55:29,928 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_055/profile.json
+2026-06-29 21:55:29,929 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_055/transactions.csv
+2026-06-29 21:55:31,305 | INFO | fintech_auditor_agent | Dossier dossier_055 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:31,306 | INFO | fintech_auditor_agent | Processing dossier: dossier_056
+2026-06-29 21:55:31,307 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_056/bureau_report.pdf
+2026-06-29 21:55:31,309 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_056/profile.json
+2026-06-29 21:55:31,311 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_056/transactions.csv
+2026-06-29 21:55:32,615 | INFO | fintech_auditor_agent | Dossier dossier_056 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:32,615 | INFO | fintech_auditor_agent | Processing dossier: dossier_057
+2026-06-29 21:55:32,616 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_057/bureau_report.pdf
+2026-06-29 21:55:32,617 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_057/profile.json
+2026-06-29 21:55:32,618 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_057/transactions.csv
+2026-06-29 21:55:34,846 | INFO | fintech_auditor_agent | Dossier dossier_057 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:34,846 | INFO | fintech_auditor_agent | Processing dossier: dossier_058
+2026-06-29 21:55:34,848 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_058/bureau_report.pdf
+2026-06-29 21:55:34,849 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_058/profile.json
+2026-06-29 21:55:34,851 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_058/transactions.csv
+2026-06-29 21:55:36,122 | INFO | fintech_auditor_agent | Dossier dossier_058 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:36,122 | INFO | fintech_auditor_agent | Processing dossier: dossier_059
+2026-06-29 21:55:36,123 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_059/bureau_report.pdf
+2026-06-29 21:55:36,124 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_059/profile.json
+2026-06-29 21:55:36,125 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_059/transactions.csv
+2026-06-29 21:55:37,394 | INFO | fintech_auditor_agent | Dossier dossier_059 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:37,394 | INFO | fintech_auditor_agent | Processing dossier: dossier_060
+2026-06-29 21:55:37,395 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_060/bureau_report.pdf
+2026-06-29 21:55:37,395 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_060/profile.json
+2026-06-29 21:55:37,397 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_060/transactions.csv
+2026-06-29 21:55:38,923 | INFO | fintech_auditor_agent | Dossier dossier_060 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:38,924 | INFO | fintech_auditor_agent | Processing dossier: dossier_061
+2026-06-29 21:55:38,925 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_061/bureau_report.pdf
+2026-06-29 21:55:38,927 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_061/profile.json
+2026-06-29 21:55:38,928 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_061/transactions.csv
+2026-06-29 21:55:40,526 | INFO | fintech_auditor_agent | Dossier dossier_061 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:40,527 | INFO | fintech_auditor_agent | Processing dossier: dossier_062
+2026-06-29 21:55:40,528 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_062/bureau_report.pdf
+2026-06-29 21:55:40,529 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_062/profile.json
+2026-06-29 21:55:40,530 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_062/transactions.csv
+2026-06-29 21:55:41,723 | INFO | fintech_auditor_agent | Dossier dossier_062 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:41,723 | INFO | fintech_auditor_agent | Processing dossier: dossier_063
+2026-06-29 21:55:41,725 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_063/bureau_report.pdf
+2026-06-29 21:55:41,726 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_063/profile.json
+2026-06-29 21:55:41,728 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_063/transactions.csv
+2026-06-29 21:55:42,910 | INFO | fintech_auditor_agent | Dossier dossier_063 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:42,910 | INFO | fintech_auditor_agent | Processing dossier: dossier_064
+2026-06-29 21:55:42,911 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_064/bureau_report.pdf
+2026-06-29 21:55:42,912 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_064/profile.json
+2026-06-29 21:55:42,913 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_064/transactions.csv
+2026-06-29 21:55:44,297 | INFO | fintech_auditor_agent | Dossier dossier_064 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:44,297 | INFO | fintech_auditor_agent | Processing dossier: dossier_065
+2026-06-29 21:55:44,299 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_065/bureau_report.pdf
+2026-06-29 21:55:44,300 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_065/profile.json
+2026-06-29 21:55:44,301 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_065/transactions.csv
+2026-06-29 21:55:45,793 | INFO | fintech_auditor_agent | Dossier dossier_065 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:45,793 | INFO | fintech_auditor_agent | Processing dossier: dossier_066
+2026-06-29 21:55:45,795 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_066/bureau_report.pdf
+2026-06-29 21:55:45,796 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_066/profile.json
+2026-06-29 21:55:45,797 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_066/transactions.csv
+2026-06-29 21:55:47,048 | INFO | fintech_auditor_agent | Dossier dossier_066 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:47,048 | INFO | fintech_auditor_agent | Processing dossier: dossier_067
+2026-06-29 21:55:47,050 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_067/bureau_report.pdf
+2026-06-29 21:55:47,051 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_067/profile.json
+2026-06-29 21:55:47,052 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_067/transactions.csv
+2026-06-29 21:55:48,194 | INFO | fintech_auditor_agent | Dossier dossier_067 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:48,195 | INFO | fintech_auditor_agent | Processing dossier: dossier_068
+2026-06-29 21:55:48,196 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_068/bureau_report.pdf
+2026-06-29 21:55:48,197 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_068/profile.json
+2026-06-29 21:55:48,198 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_068/transactions.csv
+2026-06-29 21:55:49,421 | INFO | fintech_auditor_agent | Dossier dossier_068 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:49,421 | INFO | fintech_auditor_agent | Processing dossier: dossier_069
+2026-06-29 21:55:49,422 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_069/bureau_report.pdf
+2026-06-29 21:55:49,422 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_069/profile.json
+2026-06-29 21:55:49,423 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_069/transactions.csv
+2026-06-29 21:55:50,954 | INFO | fintech_auditor_agent | Dossier dossier_069 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:50,954 | INFO | fintech_auditor_agent | Processing dossier: dossier_070
+2026-06-29 21:55:50,955 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_070/bureau_report.pdf
+2026-06-29 21:55:50,956 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_070/profile.json
+2026-06-29 21:55:50,958 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_070/transactions.csv
+2026-06-29 21:55:52,398 | INFO | fintech_auditor_agent | Dossier dossier_070 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:52,398 | INFO | fintech_auditor_agent | Processing dossier: dossier_071
+2026-06-29 21:55:52,399 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_071/bureau_report.pdf
+2026-06-29 21:55:52,400 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_071/profile.json
+2026-06-29 21:55:52,401 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_071/transactions.csv
+2026-06-29 21:55:53,815 | INFO | fintech_auditor_agent | Dossier dossier_071 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:53,815 | INFO | fintech_auditor_agent | Processing dossier: dossier_072
+2026-06-29 21:55:53,817 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_072/bureau_report.pdf
+2026-06-29 21:55:53,818 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_072/profile.json
+2026-06-29 21:55:53,819 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_072/transactions.csv
+2026-06-29 21:55:56,682 | INFO | fintech_auditor_agent | Dossier dossier_072 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:56,682 | INFO | fintech_auditor_agent | Processing dossier: dossier_073
+2026-06-29 21:55:56,684 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_073/bureau_report.pdf
+2026-06-29 21:55:56,686 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_073/profile.json
+2026-06-29 21:55:56,687 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_073/transactions.csv
+2026-06-29 21:55:58,157 | INFO | fintech_auditor_agent | Dossier dossier_073 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:58,157 | INFO | fintech_auditor_agent | Processing dossier: dossier_074
+2026-06-29 21:55:58,160 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_074/bureau_report.pdf
+2026-06-29 21:55:58,161 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_074/profile.json
+2026-06-29 21:55:58,163 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_074/transactions.csv
+2026-06-29 21:55:59,952 | INFO | fintech_auditor_agent | Dossier dossier_074 completed with status=Non-Compliant findings=1
+2026-06-29 21:55:59,952 | INFO | fintech_auditor_agent | Processing dossier: dossier_075
+2026-06-29 21:55:59,954 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_075/bureau_report.pdf
+2026-06-29 21:55:59,954 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_075/profile.json
+2026-06-29 21:55:59,956 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_075/transactions.csv
+2026-06-29 21:56:01,216 | INFO | fintech_auditor_agent | Dossier dossier_075 completed with status=Non-Compliant findings=1
+2026-06-29 21:56:01,216 | INFO | fintech_auditor_agent | Processing dossier: dossier_076
+2026-06-29 21:56:01,218 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_076/bureau_report.pdf
+2026-06-29 21:56:01,219 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_076/profile.json
+2026-06-29 21:56:01,221 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_076/transactions.csv
+2026-06-29 21:56:02,577 | INFO | fintech_auditor_agent | Dossier dossier_076 completed with status=Non-Compliant findings=1
+2026-06-29 21:56:02,578 | INFO | fintech_auditor_agent | Processing dossier: dossier_077
+2026-06-29 21:56:02,579 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_077/bureau_report.pdf
+2026-06-29 21:56:02,580 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_077/profile.json
+2026-06-29 21:56:02,581 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_077/transactions.csv
+2026-06-29 21:56:04,016 | INFO | fintech_auditor_agent | Dossier dossier_077 completed with status=Non-Compliant findings=1
+2026-06-29 21:56:04,016 | INFO | fintech_auditor_agent | Processing dossier: dossier_078
+2026-06-29 21:56:04,017 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_078/bureau_report.pdf
+2026-06-29 21:56:04,018 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_078/profile.json
+2026-06-29 21:56:04,019 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_078/transactions.csv
+2026-06-29 21:56:05,430 | INFO | fintech_auditor_agent | Dossier dossier_078 completed with status=Non-Compliant findings=1
+2026-06-29 21:56:05,431 | INFO | fintech_auditor_agent | Processing dossier: dossier_079
+2026-06-29 21:56:05,432 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_079/bureau_report.pdf
+2026-06-29 21:56:05,434 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_079/profile.json
+2026-06-29 21:56:05,436 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_079/transactions.csv
+2026-06-29 21:56:06,888 | INFO | fintech_auditor_agent | Dossier dossier_079 completed with status=Non-Compliant findings=1
+2026-06-29 21:56:06,888 | INFO | fintech_auditor_agent | Processing dossier: dossier_080
+2026-06-29 21:56:06,890 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_080/bureau_report.pdf
+2026-06-29 21:56:06,891 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_080/profile.json
+2026-06-29 21:56:06,893 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_080/transactions.csv
+2026-06-29 21:56:08,231 | INFO | fintech_auditor_agent | Dossier dossier_080 completed with status=Non-Compliant findings=1
+2026-06-29 21:56:08,232 | INFO | fintech_auditor_agent | Processing dossier: dossier_081
+2026-06-29 21:56:08,233 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_081/bureau_report.pdf
+2026-06-29 21:56:08,234 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_081/profile.json
+2026-06-29 21:56:08,235 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_081/transactions.csv
+2026-06-29 21:56:09,440 | INFO | fintech_auditor_agent | Dossier dossier_081 completed with status=Non-Compliant findings=1
+2026-06-29 21:56:09,440 | INFO | fintech_auditor_agent | Processing dossier: dossier_082
+2026-06-29 21:56:09,441 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_082/bureau_report.pdf
+2026-06-29 21:56:09,442 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_082/profile.json
+2026-06-29 21:56:09,444 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_082/transactions.csv
+2026-06-29 21:56:10,795 | INFO | fintech_auditor_agent | Dossier dossier_082 completed with status=Non-Compliant findings=1
+2026-06-29 21:56:10,795 | INFO | fintech_auditor_agent | Processing dossier: dossier_083
+2026-06-29 21:56:10,796 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_083/bureau_report.pdf
+2026-06-29 21:56:10,797 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_083/profile.json
+2026-06-29 21:56:10,799 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_083/transactions.csv
+2026-06-29 21:56:12,109 | INFO | fintech_auditor_agent | Dossier dossier_083 completed with status=Non-Compliant findings=1
+2026-06-29 21:56:12,109 | INFO | fintech_auditor_agent | Processing dossier: dossier_084
+2026-06-29 21:56:12,111 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_084/bureau_report.pdf
+2026-06-29 21:56:12,112 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_084/profile.json
+2026-06-29 21:56:12,114 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_084/transactions.csv
+2026-06-29 21:56:13,329 | INFO | fintech_auditor_agent | Dossier dossier_084 completed with status=Non-Compliant findings=1
+2026-06-29 21:56:13,329 | INFO | fintech_auditor_agent | Processing dossier: dossier_085
+2026-06-29 21:56:13,331 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_085/bureau_report.pdf
+2026-06-29 21:56:13,333 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_085/profile.json
+2026-06-29 21:56:13,335 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_085/transactions.csv
+2026-06-29 21:56:14,715 | INFO | fintech_auditor_agent | Dossier dossier_085 completed with status=Non-Compliant findings=1
+2026-06-29 21:56:14,716 | INFO | fintech_auditor_agent | Processing dossier: dossier_086
+2026-06-29 21:56:14,717 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_086/bureau_report.pdf
+2026-06-29 21:56:14,718 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_086/profile.json
+2026-06-29 21:56:14,719 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_086/transactions.csv
+2026-06-29 21:56:16,201 | INFO | fintech_auditor_agent | Dossier dossier_086 completed with status=Non-Compliant findings=1
+2026-06-29 21:56:16,201 | INFO | fintech_auditor_agent | Processing dossier: dossier_087
+2026-06-29 21:56:16,202 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_087/bureau_report.pdf
+2026-06-29 21:56:16,204 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_087/profile.json
+2026-06-29 21:56:16,205 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_087/transactions.csv
+2026-06-29 21:56:17,634 | INFO | fintech_auditor_agent | Dossier dossier_087 completed with status=Non-Compliant findings=1
+2026-06-29 21:56:17,634 | INFO | fintech_auditor_agent | Processing dossier: dossier_088
+2026-06-29 21:56:17,636 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_088/bureau_report.pdf
+2026-06-29 21:56:17,637 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_088/profile.json
+2026-06-29 21:56:17,638 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_088/transactions.csv
+2026-06-29 21:56:19,213 | INFO | fintech_auditor_agent | Dossier dossier_088 completed with status=Non-Compliant findings=1
+2026-06-29 21:56:19,213 | INFO | fintech_auditor_agent | Processing dossier: dossier_089
+2026-06-29 21:56:19,214 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_089/bureau_report.pdf
+2026-06-29 21:56:19,215 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_089/profile.json
+2026-06-29 21:56:19,217 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_089/transactions.csv
+2026-06-29 21:56:20,429 | INFO | fintech_auditor_agent | Dossier dossier_089 completed with status=Non-Compliant findings=1
+2026-06-29 21:56:20,430 | INFO | fintech_auditor_agent | Processing dossier: dossier_090
+2026-06-29 21:56:20,431 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_090/bureau_report.pdf
+2026-06-29 21:56:20,433 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_090/profile.json
+2026-06-29 21:56:20,434 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_090/transactions.csv
+2026-06-29 21:56:21,669 | INFO | fintech_auditor_agent | Dossier dossier_090 completed with status=Non-Compliant findings=1
+2026-06-29 21:56:21,669 | INFO | fintech_auditor_agent | Processing dossier: dossier_091
+2026-06-29 21:56:21,670 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_091/bureau_report.pdf
+2026-06-29 21:56:21,671 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_091/profile.json
+2026-06-29 21:56:21,672 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_091/transactions.csv
+2026-06-29 21:56:23,115 | INFO | fintech_auditor_agent | Dossier dossier_091 completed with status=Non-Compliant findings=1
+2026-06-29 21:56:23,115 | INFO | fintech_auditor_agent | Processing dossier: dossier_092
+2026-06-29 21:56:23,116 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_092/bureau_report.pdf
+2026-06-29 21:56:23,117 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_092/profile.json
+2026-06-29 21:56:23,118 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_092/transactions.csv
+2026-06-29 21:56:24,336 | INFO | fintech_auditor_agent | Dossier dossier_092 completed with status=Non-Compliant findings=1
+2026-06-29 21:56:24,336 | INFO | fintech_auditor_agent | Processing dossier: dossier_093
+2026-06-29 21:56:24,338 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_093/bureau_report.pdf
+2026-06-29 21:56:24,339 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_093/profile.json
+2026-06-29 21:56:24,341 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_093/transactions.csv
+2026-06-29 21:56:25,548 | INFO | fintech_auditor_agent | Dossier dossier_093 completed with status=Non-Compliant findings=1
+2026-06-29 21:56:25,549 | INFO | fintech_auditor_agent | Processing dossier: dossier_094
+2026-06-29 21:56:25,551 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_094/bureau_report.pdf
+2026-06-29 21:56:25,552 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_094/profile.json
+2026-06-29 21:56:25,554 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_094/transactions.csv
+2026-06-29 21:56:26,802 | INFO | fintech_auditor_agent | Dossier dossier_094 completed with status=Non-Compliant findings=1
+2026-06-29 21:56:26,802 | INFO | fintech_auditor_agent | Processing dossier: dossier_095
+2026-06-29 21:56:26,804 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_095/bureau_report.pdf
+2026-06-29 21:56:26,804 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_095/profile.json
+2026-06-29 21:56:26,806 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_095/transactions.csv
+2026-06-29 21:56:28,342 | INFO | fintech_auditor_agent | Dossier dossier_095 completed with status=Non-Compliant findings=1
+2026-06-29 21:56:28,342 | INFO | fintech_auditor_agent | Processing dossier: dossier_096
+2026-06-29 21:56:28,343 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_096/bureau_report.pdf
+2026-06-29 21:56:28,344 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_096/profile.json
+2026-06-29 21:56:28,346 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_096/transactions.csv
+2026-06-29 21:56:29,573 | INFO | fintech_auditor_agent | Dossier dossier_096 completed with status=Non-Compliant findings=1
+2026-06-29 21:56:29,574 | INFO | fintech_auditor_agent | Processing dossier: dossier_097
+2026-06-29 21:56:29,576 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_097/bureau_report.pdf
+2026-06-29 21:56:29,577 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_097/profile.json
+2026-06-29 21:56:29,578 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_097/transactions.csv
+2026-06-29 21:56:31,223 | INFO | fintech_auditor_agent | Dossier dossier_097 completed with status=Non-Compliant findings=1
+2026-06-29 21:56:31,223 | INFO | fintech_auditor_agent | Processing dossier: dossier_098
+2026-06-29 21:56:31,225 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_098/bureau_report.pdf
+2026-06-29 21:56:31,226 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_098/profile.json
+2026-06-29 21:56:31,227 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_098/transactions.csv
+2026-06-29 21:56:32,452 | INFO | fintech_auditor_agent | Dossier dossier_098 completed with status=Non-Compliant findings=1
+2026-06-29 21:56:32,452 | INFO | fintech_auditor_agent | Processing dossier: dossier_099
+2026-06-29 21:56:32,453 | INFO | fintech_auditor_agent | [PDF] 59 chars extracted from data/dossiers/dossier_099/bureau_report.pdf
+2026-06-29 21:56:32,454 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_099/profile.json
+2026-06-29 21:56:32,455 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_099/transactions.csv
+2026-06-29 21:56:33,795 | INFO | fintech_auditor_agent | Dossier dossier_099 completed with status=Non-Compliant findings=1
+2026-06-29 21:56:33,795 | INFO | fintech_auditor_agent | Processing dossier: dossier_100
+2026-06-29 21:56:33,797 | INFO | fintech_auditor_agent | [PDF] 55 chars extracted from data/dossiers/dossier_100/bureau_report.pdf
+2026-06-29 21:56:33,797 | INFO | fintech_auditor_agent | [JSON] keys=['country', 'declared_annual_income', 'employment_status', 'full_name'] from data/dossiers/dossier_100/profile.json
+2026-06-29 21:56:33,799 | INFO | fintech_auditor_agent | [CSV] rows=24 cols=['transaction_id', 'date', 'transaction_type', 'amount', 'description'] from data/dossiers/dossier_100/transactions.csv
+2026-06-29 21:56:34,973 | INFO | fintech_auditor_agent | Dossier dossier_100 completed with status=Non-Compliant findings=1
+2026-06-29 21:56:34,980 | INFO | fintech_auditor_agent | Structured report JSON written to outputs/structured_financial_audit_report.json
+2026-06-29 21:56:34,980 | INFO | fintech_auditor_agent | Structured report CSV written to outputs/structured_financial_audit_report.csv

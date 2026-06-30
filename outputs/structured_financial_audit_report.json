@@ -1,0 +1,1102 @@
+[
+  {
+    "dossier_id": "dossier_001",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 45,278.00 significantly diverges from estimated annual deposits of 543,336.48, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 45278.0,
+    "estimated_annual_deposits": 543336.48
+  },
+  {
+    "dossier_id": "dossier_002",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 70,893 significantly diverges from estimated annual deposits of 850,716, exceeding the 35% discrepancy threshold, indicating a material income reporting inconsistency.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 70893.0,
+    "estimated_annual_deposits": 850716.0
+  },
+  {
+    "dossier_id": "dossier_003",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 47,695.00 significantly diverges from estimated annual deposits of 304,732.80, indicating a discrepancy risk exceeding 35% threshold.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 47695.0,
+    "estimated_annual_deposits": 304732.80000000005
+  },
+  {
+    "dossier_id": "dossier_004",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 101,429.0 significantly diverges from estimated annual deposits of 1,217,148.48, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 101429.0,
+    "estimated_annual_deposits": 1217148.48
+  },
+  {
+    "dossier_id": "dossier_005",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 131,733 significantly diverges from estimated annual deposits of 1,580,796, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 131733.0,
+    "estimated_annual_deposits": 1580796.0
+  },
+  {
+    "dossier_id": "dossier_006",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 74,325.00 significantly diverges from estimated annual deposits of 478,278.72 by over 35%, indicating a material income discrepancy risk.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 74325.0,
+    "estimated_annual_deposits": 478278.72
+  },
+  {
+    "dossier_id": "dossier_007",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 92,019 significantly diverges from estimated annual deposits of 550,978.56 by over 35%, indicating a material income discrepancy risk.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 92019.0,
+    "estimated_annual_deposits": 550978.5599999998
+  },
+  {
+    "dossier_id": "dossier_008",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 136,329 significantly diverges from estimated annual deposits of 1,635,948, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 136329.0,
+    "estimated_annual_deposits": 1635948.0
+  },
+  {
+    "dossier_id": "dossier_009",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 106,042.0 significantly diverges from estimated annual deposits of 1,272,503.52, exceeding the 35% discrepancy threshold, indicating income reporting inconsistency.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 106042.0,
+    "estimated_annual_deposits": 1272503.52
+  },
+  {
+    "dossier_id": "dossier_010",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "The declared annual income of 104,296.0 significantly diverges from the estimated annual deposits of 734,300.64, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 104296.0,
+    "estimated_annual_deposits": 734300.6399999999
+  },
+  {
+    "dossier_id": "dossier_011",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 50,392 significantly diverges from estimated annual deposits of 262,756.80, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 50392.0,
+    "estimated_annual_deposits": 262756.80000000005
+  },
+  {
+    "dossier_id": "dossier_012",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 103,953.0 significantly diverges from estimated annual deposits of 1,247,436.0, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 103953.0,
+    "estimated_annual_deposits": 1247436.0
+  },
+  {
+    "dossier_id": "dossier_013",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 74,591.0 significantly diverges from estimated annual deposits of 895,092.48, exceeding the 35% discrepancy threshold, indicating income reporting inconsistency.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 74591.0,
+    "estimated_annual_deposits": 895092.48
+  },
+  {
+    "dossier_id": "dossier_014",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 140,771.0 significantly diverges from estimated annual deposits of 949,654.08, exceeding the 35% discrepancy threshold, indicating income reporting inconsistency.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 140771.0,
+    "estimated_annual_deposits": 949654.08
+  },
+  {
+    "dossier_id": "dossier_015",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 136,163.0 significantly diverges from estimated annual deposits of 1,633,956.48, exceeding the 35% discrepancy threshold, indicating income reporting inconsistency.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 136163.0,
+    "estimated_annual_deposits": 1633956.48
+  },
+  {
+    "dossier_id": "dossier_016",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "The declared annual income of 50,981.0 significantly diverges from the estimated annual deposits of 611,772.48, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 50981.0,
+    "estimated_annual_deposits": 611772.48
+  },
+  {
+    "dossier_id": "dossier_017",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 76,814.00 significantly diverges from estimated annual deposits of 413,824.32, exceeding the 35% discrepancy threshold, indicating income reporting inconsistency.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 76814.0,
+    "estimated_annual_deposits": 413824.32
+  },
+  {
+    "dossier_id": "dossier_018",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 62,676.0 significantly diverges from estimated annual deposits of 752,112.0, exceeding the 35% discrepancy threshold, indicating a material income reporting risk.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 62676.0,
+    "estimated_annual_deposits": 752112.0
+  },
+  {
+    "dossier_id": "dossier_019",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "The declared annual income of 77,697.0 significantly diverges from the estimated annual deposits of 932,364.0, exceeding the 35% discrepancy threshold, indicating a material income reporting risk.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 77697.0,
+    "estimated_annual_deposits": 932364.0
+  },
+  {
+    "dossier_id": "dossier_020",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 76,335 significantly diverges from estimated annual deposits of 357,609, exceeding the 35% discrepancy threshold, indicating a risk of income misstatement.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 76335.0,
+    "estimated_annual_deposits": 357609.6000000001
+  },
+  {
+    "dossier_id": "dossier_021",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 169,427.0 significantly diverges from estimated annual deposits of 2,033,124.48, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 169427.0,
+    "estimated_annual_deposits": 2033124.4800000004
+  },
+  {
+    "dossier_id": "dossier_022",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 45,248.0 significantly diverges from estimated annual deposits of 542,976.48, indicating a discrepancy risk exceeding 35% threshold.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 45248.0,
+    "estimated_annual_deposits": 542976.48
+  },
+  {
+    "dossier_id": "dossier_023",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 87,830.00 significantly diverges from estimated annual deposits of 1,053,960.48, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 87830.0,
+    "estimated_annual_deposits": 1053960.48
+  },
+  {
+    "dossier_id": "dossier_024",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 76,237.0 significantly diverges from estimated annual deposits of 914,843.52, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 76237.0,
+    "estimated_annual_deposits": 914843.52
+  },
+  {
+    "dossier_id": "dossier_025",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 163,316.0 significantly diverges from estimated annual deposits of 1,081,075.68, exceeding the 35% discrepancy threshold, indicating income reporting inconsistency.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 163316.0,
+    "estimated_annual_deposits": 1081075.68
+  },
+  {
+    "dossier_id": "dossier_026",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 129,153.0 significantly diverges from estimated annual deposits of 906,795.36, exceeding the 35% discrepancy threshold, indicating income reporting inconsistency.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 129153.0,
+    "estimated_annual_deposits": 906795.36
+  },
+  {
+    "dossier_id": "dossier_027",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 138,463.0 significantly diverges from estimated annual deposits of 1,661,555.52, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 138463.0,
+    "estimated_annual_deposits": 1661555.52
+  },
+  {
+    "dossier_id": "dossier_028",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 51,545.0 significantly diverges from estimated annual deposits of 618,540.48 by over 35%, indicating a substantial income discrepancy risk.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 51545.0,
+    "estimated_annual_deposits": 618540.48
+  },
+  {
+    "dossier_id": "dossier_029",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "The declared annual income of 133,214.0 significantly diverges from the estimated annual deposits of 1,598,568.48, exceeding the 35% discrepancy threshold, indicating a material income reporting risk.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 133214.0,
+    "estimated_annual_deposits": 1598568.48
+  },
+  {
+    "dossier_id": "dossier_030",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 160,863 significantly diverges from estimated annual deposits of 1,930,356, exceeding the 35% discrepancy threshold, indicating a risk of income misstatement.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 160863.0,
+    "estimated_annual_deposits": 1930356.0
+  },
+  {
+    "dossier_id": "dossier_031",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 112,798.0 significantly diverges from estimated annual deposits of 501,019.2 by over 35%, indicating a material income discrepancy risk.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 112798.0,
+    "estimated_annual_deposits": 501019.20000000007
+  },
+  {
+    "dossier_id": "dossier_032",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "The declared annual income of 117,456.0 significantly diverges from the estimated annual deposits of 1,409,472.0, exceeding the 35% discrepancy threshold, indicating a material income discrepancy risk.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 117456.0,
+    "estimated_annual_deposits": 1409472.0
+  },
+  {
+    "dossier_id": "dossier_033",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 86057.0 significantly diverges from estimated annual deposits of 534123.36, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 86057.0,
+    "estimated_annual_deposits": 534123.3600000001
+  },
+  {
+    "dossier_id": "dossier_034",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 69,742.00 significantly diverges from estimated annual deposits of 836,903.52, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 69742.0,
+    "estimated_annual_deposits": 836903.52
+  },
+  {
+    "dossier_id": "dossier_035",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 47,276.00 significantly diverges from estimated annual deposits of 567,312.48, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 47276.0,
+    "estimated_annual_deposits": 567312.48
+  },
+  {
+    "dossier_id": "dossier_036",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 149,387.0 significantly diverges from estimated annual deposits of 700,819.2 by over 35%, indicating a substantial income discrepancy risk.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 149387.0,
+    "estimated_annual_deposits": 700819.2000000002
+  },
+  {
+    "dossier_id": "dossier_037",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 147,582 significantly diverges from estimated annual deposits of 1,770,984, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 147582.0,
+    "estimated_annual_deposits": 1770984.0
+  },
+  {
+    "dossier_id": "dossier_038",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 99,080.00 significantly diverges from estimated annual deposits of 1,188,960.48, exceeding the 35% discrepancy threshold, indicating a high income discrepancy risk.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 99080.0,
+    "estimated_annual_deposits": 1188960.48
+  },
+  {
+    "dossier_id": "dossier_039",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 140,366.0 significantly diverges from estimated annual deposits of 1,684,392.48, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 140366.0,
+    "estimated_annual_deposits": 1684392.48
+  },
+  {
+    "dossier_id": "dossier_040",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 53,221.0 significantly diverges from estimated annual deposits of 638,651.52, indicating a discrepancy risk exceeding 35%.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 53221.0,
+    "estimated_annual_deposits": 638651.52
+  },
+  {
+    "dossier_id": "dossier_041",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 87,056 significantly diverges from estimated annual deposits of 1,044,672.48, exceeding the 35% discrepancy threshold, indicating a risk of income misstatement.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 87056.0,
+    "estimated_annual_deposits": 1044672.48
+  },
+  {
+    "dossier_id": "dossier_042",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 119,278 significantly diverges from estimated annual deposits of 850,430.88, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 119278.0,
+    "estimated_annual_deposits": 850430.8800000002
+  },
+  {
+    "dossier_id": "dossier_043",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 43,607.0 significantly diverges from estimated annual deposits of 258,249.6, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 43607.0,
+    "estimated_annual_deposits": 258249.60000000003
+  },
+  {
+    "dossier_id": "dossier_044",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 74,530.00 significantly diverges from estimated annual deposits of 339,510.24 by over 35%, indicating a material income discrepancy risk.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 74530.0,
+    "estimated_annual_deposits": 339510.24
+  },
+  {
+    "dossier_id": "dossier_045",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "The declared annual income of 123,987.0 significantly diverges from the estimated annual deposits of 1,487,844.0, exceeding the 35% discrepancy threshold, indicating a material income reporting risk.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 123987.0,
+    "estimated_annual_deposits": 1487844.0
+  },
+  {
+    "dossier_id": "dossier_046",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 163,098 significantly diverges from estimated annual deposits of 1,957,176, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 163098.0,
+    "estimated_annual_deposits": 1957176.0
+  },
+  {
+    "dossier_id": "dossier_047",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 99,560.0 significantly diverges from estimated annual deposits of 1,194,720.48, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 99560.0,
+    "estimated_annual_deposits": 1194720.48
+  },
+  {
+    "dossier_id": "dossier_048",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 117,392.0 significantly diverges from estimated annual deposits of 1,408,704.48, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 117392.0,
+    "estimated_annual_deposits": 1408704.48
+  },
+  {
+    "dossier_id": "dossier_049",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 84,081 significantly diverges from estimated annual deposits of 1,008,972, exceeding the 35% discrepancy threshold, indicating a risk of income misstatement.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 84081.0,
+    "estimated_annual_deposits": 1008972.0
+  },
+  {
+    "dossier_id": "dossier_050",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 128,200.0 significantly diverges from estimated annual deposits of 1,538,399.52, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 128200.0,
+    "estimated_annual_deposits": 1538399.52
+  },
+  {
+    "dossier_id": "dossier_051",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 146,767.0 significantly diverges from estimated annual deposits of 1,761,203.52, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 146767.0,
+    "estimated_annual_deposits": 1761203.52
+  },
+  {
+    "dossier_id": "dossier_052",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "The declared annual income of 151,408.0 significantly diverges from the estimated annual deposits of 855,076.32 by more than 35%, indicating a substantial income discrepancy risk.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 151408.0,
+    "estimated_annual_deposits": 855076.3200000001
+  },
+  {
+    "dossier_id": "dossier_053",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "The declared annual income of 137,164.0 significantly diverges from the estimated annual deposits of 698,941.44 by more than 35%, indicating a substantial income discrepancy risk.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 137164.0,
+    "estimated_annual_deposits": 698941.4400000002
+  },
+  {
+    "dossier_id": "dossier_054",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 103,993.0 significantly diverges from estimated annual deposits of 656,786.88, exceeding the 35% discrepancy threshold, indicating income reporting inconsistency.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 103993.0,
+    "estimated_annual_deposits": 656786.8800000002
+  },
+  {
+    "dossier_id": "dossier_055",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 60,894.00 significantly diverges from estimated annual deposits of 330,649.92 by over 35%, indicating a material income discrepancy risk.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 60894.0,
+    "estimated_annual_deposits": 330649.92
+  },
+  {
+    "dossier_id": "dossier_056",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "The declared annual income of 46,705.0 significantly diverges from the estimated annual deposits of 560,459.52, exceeding the 35% discrepancy threshold, indicating a material income reporting inconsistency.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 46705.0,
+    "estimated_annual_deposits": 560459.52
+  },
+  {
+    "dossier_id": "dossier_057",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 80,452.0 significantly diverges from estimated annual deposits of 965,423.52, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 80452.0,
+    "estimated_annual_deposits": 965423.52
+  },
+  {
+    "dossier_id": "dossier_058",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 102,236.0 significantly diverges from estimated annual deposits of 1,226,832.48, exceeding the 35% discrepancy threshold, indicating a risk of income misstatement.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 102236.0,
+    "estimated_annual_deposits": 1226832.48
+  },
+  {
+    "dossier_id": "dossier_059",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 92,422 significantly diverges from estimated annual deposits of 624,773, exceeding the 35% discrepancy threshold, indicating income reporting inconsistency.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 92422.0,
+    "estimated_annual_deposits": 624772.7999999998
+  },
+  {
+    "dossier_id": "dossier_060",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "The declared annual income of 151,161.0 significantly diverges from the estimated annual deposits of 1,813,932.0 by over 35%, indicating a substantial income discrepancy risk.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 151161.0,
+    "estimated_annual_deposits": 1813932.0
+  },
+  {
+    "dossier_id": "dossier_061",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 117,965.0 significantly diverges from estimated annual deposits of 1,415,580.48, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 117965.0,
+    "estimated_annual_deposits": 1415580.48
+  },
+  {
+    "dossier_id": "dossier_062",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 168,796.0 significantly diverges from estimated annual deposits of 2,025,551.52, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 168796.0,
+    "estimated_annual_deposits": 2025551.5199999996
+  },
+  {
+    "dossier_id": "dossier_063",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "The declared annual income of 76,663.0 significantly diverges from the estimated annual deposits of 919,955.52 by more than 35%, indicating a material income discrepancy risk.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 76663.0,
+    "estimated_annual_deposits": 919955.52
+  },
+  {
+    "dossier_id": "dossier_064",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 125,283.0 significantly diverges from estimated annual deposits of 1,503,396.0, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 125283.0,
+    "estimated_annual_deposits": 1503396.0
+  },
+  {
+    "dossier_id": "dossier_065",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 96,935.00 significantly diverges from estimated annual deposits of 1,163,220.48, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 96935.0,
+    "estimated_annual_deposits": 1163220.48
+  },
+  {
+    "dossier_id": "dossier_066",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 126,518.0 significantly diverges from estimated annual deposits of 1,518,216.48, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 126518.0,
+    "estimated_annual_deposits": 1518216.48
+  },
+  {
+    "dossier_id": "dossier_067",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 50,992.0 significantly diverges from estimated annual deposits of 611,903.52, exceeding the 35% discrepancy threshold, indicating income reporting inconsistency.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 50992.0,
+    "estimated_annual_deposits": 611903.52
+  },
+  {
+    "dossier_id": "dossier_068",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 43,947.0 significantly diverges from estimated annual deposits of 231,808.32, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 43947.0,
+    "estimated_annual_deposits": 231808.32
+  },
+  {
+    "dossier_id": "dossier_069",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 144,659 significantly diverges from estimated annual deposits of 1,001,944.80, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 144659.0,
+    "estimated_annual_deposits": 1001944.7999999999
+  },
+  {
+    "dossier_id": "dossier_070",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "The declared annual income of 118,724.0 significantly diverges from the estimated annual deposits of 1,424,688.48, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 118724.0,
+    "estimated_annual_deposits": 1424688.48
+  },
+  {
+    "dossier_id": "dossier_071",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 86,424.0 significantly diverges from estimated annual deposits of 577,507.68, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 86424.0,
+    "estimated_annual_deposits": 577507.6799999999
+  },
+  {
+    "dossier_id": "dossier_072",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 49,861.0 significantly diverges from estimated annual deposits of 297,141.12, exceeding the 35% discrepancy threshold, indicating income reporting inconsistency.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 49861.0,
+    "estimated_annual_deposits": 297141.12
+  },
+  {
+    "dossier_id": "dossier_073",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 56,184 significantly diverges from estimated annual deposits of 294,985, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 56184.0,
+    "estimated_annual_deposits": 294985.4400000001
+  },
+  {
+    "dossier_id": "dossier_074",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 134,104 significantly diverges from estimated annual deposits of 869,963, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 134104.0,
+    "estimated_annual_deposits": 869963.0400000002
+  },
+  {
+    "dossier_id": "dossier_075",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 143,821.0 significantly diverges from estimated annual deposits of 1,725,851.52, exceeding the 35% discrepancy threshold, indicating income reporting inconsistency.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 143821.0,
+    "estimated_annual_deposits": 1725851.52
+  },
+  {
+    "dossier_id": "dossier_076",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 119,743.0 significantly diverges from estimated annual deposits of 1,436,915.52, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 119743.0,
+    "estimated_annual_deposits": 1436915.52
+  },
+  {
+    "dossier_id": "dossier_077",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "The declared annual income of 91,834.0 significantly diverges from the estimated annual deposits of 532,429.92, exceeding the 35% discrepancy threshold, indicating a risk of income misstatement.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 91834.0,
+    "estimated_annual_deposits": 532429.9199999999
+  },
+  {
+    "dossier_id": "dossier_078",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "The declared annual income of 95,088.0 significantly diverges from the estimated annual deposits of 405,319.68, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 95088.0,
+    "estimated_annual_deposits": 405319.68
+  },
+  {
+    "dossier_id": "dossier_079",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "The declared annual income of 64,037.0 significantly diverges from the estimated annual deposits of 283,628.16, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 64037.0,
+    "estimated_annual_deposits": 283628.16000000003
+  },
+  {
+    "dossier_id": "dossier_080",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 143,298.0 significantly diverges from estimated annual deposits of 871,803.36, exceeding the 35% discrepancy threshold, indicating income discrepancy risk.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 143298.0,
+    "estimated_annual_deposits": 871803.36
+  },
+  {
+    "dossier_id": "dossier_081",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 49,362 significantly diverges from estimated annual deposits of 259,438, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 49362.0,
+    "estimated_annual_deposits": 259437.60000000003
+  },
+  {
+    "dossier_id": "dossier_082",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 161,150 significantly diverges from estimated annual deposits of 1,068,336, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 161150.0,
+    "estimated_annual_deposits": 1068336.0
+  },
+  {
+    "dossier_id": "dossier_083",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 121,928.0 significantly diverges from estimated annual deposits of 1,463,136.48, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 121928.0,
+    "estimated_annual_deposits": 1463136.48
+  },
+  {
+    "dossier_id": "dossier_084",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 160,796.0 significantly diverges from estimated annual deposits of 1,929,552.48, exceeding the 35% discrepancy threshold, indicating income reporting inconsistency.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 160796.0,
+    "estimated_annual_deposits": 1929552.4800000004
+  },
+  {
+    "dossier_id": "dossier_085",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 134,121.0 significantly diverges from estimated annual deposits of 896,850.72, exceeding the 35% discrepancy threshold, indicating income reporting inconsistency.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 134121.0,
+    "estimated_annual_deposits": 896850.72
+  },
+  {
+    "dossier_id": "dossier_086",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 112,748.0 significantly diverges from estimated annual deposits of 1,352,976.48, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 112748.0,
+    "estimated_annual_deposits": 1352976.48
+  },
+  {
+    "dossier_id": "dossier_087",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 100,222.0 significantly diverges from estimated annual deposits of 604,517.76, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 100222.0,
+    "estimated_annual_deposits": 604517.76
+  },
+  {
+    "dossier_id": "dossier_088",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 149,071.0 significantly diverges from estimated annual deposits of 1,788,851.52, exceeding the 35% discrepancy threshold, indicating a risk of income misstatement.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 149071.0,
+    "estimated_annual_deposits": 1788851.52
+  },
+  {
+    "dossier_id": "dossier_089",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 99,340.0 significantly diverges from estimated annual deposits of 444,561.12 by over 35%, indicating a material income discrepancy risk.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 99340.0,
+    "estimated_annual_deposits": 444561.12
+  },
+  {
+    "dossier_id": "dossier_090",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 47,020.0 significantly diverges from estimated annual deposits of 237,951.36 by over 35%, indicating a material income discrepancy risk.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 47020.0,
+    "estimated_annual_deposits": 237951.36
+  },
+  {
+    "dossier_id": "dossier_091",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 57,970.0 significantly diverges from estimated annual deposits of 251,778.24, exceeding the 35% discrepancy threshold, indicating a risk of income misstatement.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 57970.0,
+    "estimated_annual_deposits": 251778.23999999996
+  },
+  {
+    "dossier_id": "dossier_092",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 129,080.0 significantly diverges from estimated annual deposits of 1,548,960.48, exceeding the 35% discrepancy threshold, indicating a risk of income misstatement.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 129080.0,
+    "estimated_annual_deposits": 1548960.48
+  },
+  {
+    "dossier_id": "dossier_093",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 87,193.0 significantly diverges from estimated annual deposits of 1,046,315.52, exceeding the 35% discrepancy threshold, indicating a risk of income misstatement.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 87193.0,
+    "estimated_annual_deposits": 1046315.52
+  },
+  {
+    "dossier_id": "dossier_094",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 59,675.0 significantly diverges from estimated annual deposits of 261,931.68 by over 35%, indicating a material income discrepancy risk.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 59675.0,
+    "estimated_annual_deposits": 261931.68000000005
+  },
+  {
+    "dossier_id": "dossier_095",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 155,481.0 significantly diverges from estimated annual deposits of 1,865,772.0, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 155481.0,
+    "estimated_annual_deposits": 1865772.0
+  },
+  {
+    "dossier_id": "dossier_096",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 52,345.0 significantly diverges from estimated annual deposits of 628,139.52, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 52345.0,
+    "estimated_annual_deposits": 628139.52
+  },
+  {
+    "dossier_id": "dossier_097",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 122,589.0 significantly diverges from estimated annual deposits of 1,471,068.0, exceeding the 35% discrepancy threshold, indicating a material income reporting risk.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 122589.0,
+    "estimated_annual_deposits": 1471068.0
+  },
+  {
+    "dossier_id": "dossier_098",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 72,932 significantly diverges from estimated annual deposits of 476,650, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 72932.0,
+    "estimated_annual_deposits": 476650.0800000001
+  },
+  {
+    "dossier_id": "dossier_099",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 138,426.0 significantly diverges from estimated annual deposits of 658,650.24, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 138426.0,
+    "estimated_annual_deposits": 658650.24
+  },
+  {
+    "dossier_id": "dossier_100",
+    "overall_compliance_status": "Non-Compliant",
+    "findings_count": 1,
+    "executive_summary": "Declared annual income of 148,235.0 significantly diverges from estimated annual deposits of 1,778,820.48, exceeding the 35% discrepancy threshold, indicating a risk of income misreporting.",
+    "findings": [
+      "Income discrepancy risk: declared annual income diverges from annualized deposits by >=35%"
+    ],
+    "declared_annual_income": 148235.0,
+    "estimated_annual_deposits": 1778820.48
+  }
+]
